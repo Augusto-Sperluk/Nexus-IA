@@ -1,94 +1,139 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10131c">
-    <title>NEXUS AI</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090611">
+<title>Nexus IA</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            background: #10131c;
-            color: white;
-            font-family: Arial, sans-serif;
-            min-height: 100vh;
-        }
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at center, #241039, #090611 70%);
+    color: #F2ECFF;
+    font-family: Arial, sans-serif;
+}
 
-        header {
-            padding: 22px;
-            border-bottom: 1px solid #292e3b;
-        }
+header {
+    padding: 22px 24px;
+    border-bottom: 1px solid #302044;
+}
 
-        header h1 {
-            font-size: 25px;
-            color: #8b9cff;
-        }
+header h1 {
+    color: #B78AFF;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
 
-        header p {
-            color: #9298a8;
-            margin-top: 5px;
-        }
+header p {
+    color: #A99BBE;
+    margin-top: 5px;
+    font-size: 13px;
+}
 
-        main {
-            padding: 22px;
-        }
+main {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 20px;
+}
 
-        .welcome {
-            margin: 35px 0;
-            text-align: center;
-        }
+.welcome {
+    text-align: center;
+    margin-top: 35px;
+}
 
-        .welcome h2 {
-            font-size: 25px;
-            margin-bottom: 10px;
-        }
+.logo {
+    display: block;
+    width: min(85%, 340px);
+    height: auto;
+    margin: 0 auto 25px;
+    filter: drop-shadow(0 0 25px #792BEE55);
+}
 
-        .welcome p {
-            color: #9298a8;
-        }
+.welcome h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
 
-        .chat {
-            margin-top: 35px;
-        }
+.welcome p {
+    color: #A99BBE;
+    font-size: 14px;
+}
 
-        .chat input {
-            width: 100%;
-            padding: 17px;
-            border: 1px solid #343a4a;
-            border-radius: 12px;
-            background: #1b2030;
-            color: white;
-            font-size: 16px;
-        }
-    </style>
+.chat {
+    margin-top: 55px;
+}
+
+.chat input {
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #49316A;
+    border-radius: 16px;
+    outline: none;
+    background: #151020;
+    color: white;
+    font-size: 16px;
+}
+
+.chat input:focus {
+    border-color: #B78AFF;
+    box-shadow: 0 0 15px #792BEE44;
+}
+
+.chat input::placeholder {
+    color: #82748F;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #756583;
+    font-size: 11px;
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>NEXUS AI</h1>
-        <p>Seu hub de inteligência artificial</p>
-    </header>
+<header>
+    <h1>NEXUS IA</h1>
+    <p>Sua assistente inteligente</p>
+</header>
 
-    <main>
-        <section class="welcome">
-            <h2>Olá! Como posso ajudar?</h2>
-            <p>O que vamos desenvolver hoje?</p>
-        </section>
+<main>
 
-        <section class="chat">
-            <input
-                type="text"
-                placeholder="Digite sua mensagem..."
-            >
-        </section>
-    </main>
+    <section class="welcome">
+
+        <img
+            src="logo.png"
+            alt="Logomarca Nexus IA"
+            class="logo"
+        >
+
+        <h2>Olá! Como posso ajudar?</h2>
+        <p>O que vamos desenvolver hoje?</p>
+
+    </section>
+
+    <section class="chat">
+        <input
+            type="text"
+            placeholder="Digite sua mensagem..."
+        >
+    </section>
+
+    <footer>
+        NEXUS IA · Sua assistente inteligente
+    </footer>
+
+</main>
 
 </body>
 </html>
