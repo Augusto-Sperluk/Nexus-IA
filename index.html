@@ -97,6 +97,49 @@ footer {
     color: #756583;
     font-size: 11px;
 }
+    
+.modules {
+    margin-top: 45px;
+}
+
+.modules h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: #F2ECFF;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.module-card {
+    min-height: 115px;
+    padding: 18px 12px;
+    border: 1px solid #38234F;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #211438, #130D20);
+    color: #F2ECFF;
+    text-align: left;
+}
+
+.module-card .icon {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.module-card h4 {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.module-card:active {
+    border-color: #B78AFF;
+    background: #302044;
+}
+    
 </style>
 </head>
 
@@ -128,7 +171,46 @@ footer {
             placeholder="Digite sua mensagem..."
         >
     </section>
+    
+    <section class="modules">
 
+    <h3>Explore o Nexus IA</h3>
+
+    <div class="module-grid">
+
+        <div class="module-card">
+            <span class="icon">📚</span>
+            <h4>Estudos</h4>
+        </div>
+
+        <div class="module-card">
+            <span class="icon">🔎</span>
+            <h4>Pesquisa</h4>
+        </div>
+
+        <div class="module-card">
+            <span class="icon">📅</span>
+            <h4>Planejamento</h4>
+        </div>
+
+        <div class="module-card">
+            <span class="icon">💻</span>
+            <h4>Programação e Tecnologia</h4>
+        </div>
+
+        <div class="module-card">
+            <span class="icon">✍️</span>
+            <h4>Escrita e Criatividade</h4>
+        </div>
+
+        <div class="module-card">
+            <span class="icon">🧪</span>
+            <h4>Laboratório de IA</h4>
+        </div>
+
+    </div>
+    </section>
+    
     <footer>
         NEXUS IA · Sua assistente pessoal
     </footer>
